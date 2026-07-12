@@ -1,0 +1,17 @@
+event_id,date,event_name,category,description,expected_price_direction
+1,1990-08-02,Iraq invades Kuwait,Geopolitical Conflict,Iraqi forces invade Kuwait triggering the Gulf War and fears of a major supply disruption from the Middle East.,Increase
+2,1997-07-02,Asian Financial Crisis begins,Economic Shock,"Currency collapse in Thailand spreads across Asia, sharply reducing regional oil demand forecasts.",Decrease
+3,2001-09-11,September 11 terrorist attacks,Geopolitical Shock,Attacks on the US create global economic uncertainty and a temporary drop in travel and energy demand.,Decrease
+4,2003-03-20,US-led invasion of Iraq,Geopolitical Conflict,"Coalition forces invade Iraq, raising concerns over the security of Iraqi oil infrastructure and exports.",Increase
+5,2008-07-11,Brent crude reaches pre-crisis record high,Market Event,"Brent prices peak near record highs amid strong global demand and a weak US dollar, shortly before the financial crisis.",Increase
+6,2008-09-15,Collapse of Lehman Brothers,Economic Shock,"The bankruptcy triggers the Global Financial Crisis, causing a collapse in global demand and oil prices.",Decrease
+7,2011-02-15,Arab Spring / Libyan civil war,Geopolitical Conflict,Political unrest across the Middle East and North Africa disrupts Libyan oil production and exports.,Increase
+8,2014-11-27,OPEC declines to cut production,OPEC Policy,"OPEC's Vienna meeting maintains output despite a global supply glut, accelerating a price collapse.",Decrease
+9,2016-01-16,Iran sanctions lifted (JCPOA Implementation Day),Sanctions,"International sanctions on Iranian oil exports are lifted, adding supply to an already oversupplied market.",Decrease
+10,2016-11-30,OPEC+ agrees first production cut since 2008,OPEC Policy,OPEC and non-OPEC producers agree to coordinated output cuts to support prices after two years of oversupply.,Increase
+11,2018-05-08,US withdraws from Iran nuclear deal,Sanctions,"The US reinstates sanctions on Iranian oil exports, tightening expected global supply.",Increase
+12,2019-09-14,Drone attacks on Saudi Aramco facilities,Geopolitical Conflict,Attacks on the Abqaiq and Khurais facilities temporarily knock out roughly half of Saudi Arabia's oil output.,Increase
+13,2020-03-08,Saudi-Russia oil price war,OPEC Policy,Collapse of the OPEC+ agreement leads Saudi Arabia to sharply increase output and cut prices.,Decrease
+14,2020-04-12,Record OPEC+ production cut agreement,OPEC Policy,Producers agree to historic output cuts in response to collapsing COVID-19 demand.,Increase
+15,2020-04-20,COVID-19 demand collapse / negative US oil prices,Economic Shock,Global lockdowns collapse fuel demand; storage shortages briefly send US crude futures negative.,Decrease
+16,2022-02-24,Russia invades Ukraine,Geopolitical Conflict,The invasion triggers sanctions on Russian energy exports and fears of a major supply shock in Europe.,Increase

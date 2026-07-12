@@ -1,5 +1,4 @@
 data/
-notebooks/
 *.csv
 venv/
 __pycache__/
