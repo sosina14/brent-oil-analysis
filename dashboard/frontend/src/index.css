@@ -1,0 +1,47 @@
+:root {
+  --bg: #12171d;
+  --bg-panel: #1a222b;
+  --bg-panel-raised: #202a35;
+  --border: #2b3946;
+  --text: #e7ebee;
+  --text-muted: #8b98a5;
+  --gold: #e3a008;
+  --gold-dim: #8a6414;
+  --price-line: #4fb0c6;
+  --cat-conflict: #c1440e;
+  --cat-economic: #7c5295;
+  --cat-opec: #2f8f7a;
+  --cat-sanctions: #6b7280;
+  --cat-market: #b08d1f;
+
+  --font-display: "Zilla Slab", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select { font-family: inherit; }
+
+a { color: var(--gold); }
+
+::selection { background: var(--gold-dim); color: var(--text); }
+
+/* Visible keyboard focus, kept subtle but present */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
